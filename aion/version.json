@@ -1,0 +1,41 @@
+{
+  "surum": 211,
+  "etiket": "0.9.26",
+  "notlar": "v0.9.26 güncelleme notları\n\n• Bu BuRcu'nun son sürümü. 08.12.2026'dan sonra güncelleme gelmeyecek; uygulama çalışmaya devam eder, verilerin bilgisayarında kalır.\n• Party Finder, Özet ve Oyuncu Ara'daki BuRcu dizin puanları kaldırıldı.\n• Güvenlik iyileştirmeleri yapıldı.\n\nv0.9.25 güncelleme notları\n\n• Performans iyileştirmeleri yapıldı.\n\nv0.9.24 güncelleme notları\n\n• Oyuncu Ara'da sonuçlardaki puan artık BuRcu puanı (o zindanı bitirenlere göre); dizinde olmayan oyuncuda Abyss Logs.\n• Party Finder'da bir süre boş gelen dizin puanları yeniden geliyor.\n\nv0.9.23 güncelleme notları\n\n• Party Finder'da oyuncu kartında artık Questlog yüzdeliği de görünüyor (son 14 gün ortalaması ve en iyi).\n• Party Finder puanı Questlog'un güncel EU verisiyle daha doğru hesaplanıyor.\n\nv0.9.22 güncelleme notları\n\n• Party Finder'daki katılma listesi ve parti çubuğundaki puanlar bir süre sonra kaybolabiliyordu, düzeldi.\n\nv0.9.21 güncelleme notları\n\n• Party Finder puanı artık partiye kattığı efektif hasara (rDPS) göre; Chanter ve Cleric kendi class'larıyla kıyaslanır.\n• Party Finder kartında yeni satır: son 14 günün rDPS ve DPS ortalaması ile en iyileri.\n• Oyuncu Ara'daki Parse'lar tablosunda Party Finder'daki puan da var.\n\nv0.9.20 güncelleme notları\n\n• Party Finder puanı artık oyuncunun gerçek loglarına göre: o zindanı bitiren herkese kıyasla son 14 günlük DPS ortalaması ve en iyi DPS'i. Altında \"14 gün: ort · en iyi\" yazar.\n• Özet'te hasar skorunun yanında Log puanı: kendi loglarına göre 0-100.\n• Yüzükte hedeflerin hepsi tamamsa kalan satıra aktif önerilmez, stat kalabilir.\n• Questlog'a public yüklediğin loglar oyuncu dizinine eklenir; Party Finder herkes için daha çok kişi bulur.\n\nv0.9.19 güncelleme notları\n\n• Party Finder: notlar odanın şu anki stage'ine göre; oda stage değiştirince yeniden hesaplanıyor.\n• Party Finder rozeti her zaman genel sırayı gösteriyor (bütün class'lara göre).\n\nv0.9.18 güncelleme notları\n\n• Sync sayfası sadeleşti: bütün denemeler \"Bütün denemeler\" bölümünde, asıl tablo ilk ekranda.\n• Overlay'ler ve dar pencere daha kolay okunuyor.\n\nv0.9.17 güncelleme notları\n\n• Party Finder: odaya yeni katılanın notu parti çubuğunda hemen çıkıyor, ayrılanınki hemen kalkıyor.\n• Fare oda listesinin üstündeyken parti çubuğundaki notlar artık kaybolmuyor.",
+  "exe": 63,
+  "exe_sha256": "ee447294bc7eb43f3aa7469ba9928ce81eb44f2d9461ff2a9283f936d2f63b9a",
+  "siniflar": {
+    "assassin": {
+      "sayfa": 211,
+      "sha256": "be09b13cf8cddd05c1391159ca6c69bd277c07e0d03e30f16daf495753251c94"
+    },
+    "chanter": {
+      "sayfa": 211,
+      "sha256": "2168272dfbd53217f3af1f50bb41a166ea2c4966cbbc2e1b6213889f14bec282"
+    },
+    "cleric": {
+      "sayfa": 211,
+      "sha256": "477db8d72cb1256caac76a1b03567cd47f5107d3a1771a1012022ff2b676f431"
+    },
+    "gladiator": {
+      "sayfa": 211,
+      "sha256": "35095fa446d64b2c2162624d001e95b568a8debca00c1368989d34ed752a47a7"
+    },
+    "ranger": {
+      "sayfa": 211,
+      "sha256": "ace61b03fee601eadce8555b7f14689958d661781d009f5b97de6527588a0750"
+    },
+    "sorcerer": {
+      "sayfa": 211,
+      "sha256": "44d672466bd44843d8a874d3c7b3fdf6b2d19161eb6ea0c0b60848a36188ebbd"
+    },
+    "spiritmaster": {
+      "sayfa": 211,
+      "sha256": "60a0ed4491460d4cc3996c476cb306bb689ab5fced8a4844c53f7c14ab3b5393"
+    },
+    "templar": {
+      "sayfa": 211,
+      "sha256": "3db393a3d35d0935f3abea93ee3f36adc53ea79917972a1d39a315da7c5d629b"
+    }
+  }
+}
